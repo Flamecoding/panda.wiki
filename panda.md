@@ -35,7 +35,7 @@ Java, Oracle SQL, Javascript, html, JSP
 
 회원가입 및 로그인> 
 *  회원가입 시 생성된 정보를 memberDTO를 통해 디비에 저장
-*  meberDTO: ${id},${pw},${name},${point},${age},${email},${phone},${adress} 로 구성
+*  meberDTO: ${id},${pw},${name},${point},${email},${phone},${adress} 로 구성
 *  로그인 시 디비에 저장된 정보를 memberDTO에 담아 id와 pw일치 체크 및 정규형검사
 *  로그인 성공시 session에 id를 담아 main으로 보냄 
 *  로그인 실패시 redirect로 main, alert창을 통해 "로그인실패"
